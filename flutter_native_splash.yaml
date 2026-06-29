@@ -1,0 +1,7 @@
+flutter_native_splash:
+  color: "#ffffff"
+  image: "app_icon_final.png"
+  android_12:
+    image: "app_icon_final.png"
+    color: "#ffffff"
+  web: false
